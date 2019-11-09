@@ -6,7 +6,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 
 * [[What is CMTools? | What Is CMTools]]
 * [[Set up and troubleshooting | Set Up And Troubleshooting]]
-* [[UI introduction | UI Introduction]] COMING SOON
+* [[UI introduction | UI Introduction]]
 
 ### Basics
 

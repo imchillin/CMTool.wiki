@@ -4,7 +4,7 @@ Make sure to always use the latest version of CMTools as it usually has most bug
 
 In any case, make sure to download `CMTool.zip` and not the `SourceCode.zip`,  unless you know what you're doing.
 
-##   White Screen when starting CMTools
+##   White Screen When Starting CMTools
 
 If CMTools starts but all you see is a white screen, you should go to the folder where you have unpacked the CMTools to and then delete everything inside it, after which you should redownload the tool from links above. 
 
@@ -12,15 +12,15 @@ Keep in mind that all your saved outfits will be kept as they are saved in „My
 
 > Make sure CMTool has its own folder that is NOT on the Desktop and has Administrator Privileges. Your antivirus might block it from accessing and writing to „My Documents“ folder, make sure to disable your antivirus from scanning and blocking it.
 
-## Error message when starting/using CMTools
+## Error Message When Starting Or Using CMTools
 
  If reinstalling Concept Matrix into its own non-Desktop folder does not resolve the error message, please post the error log from your Concept Matrix folder in #report-a-bug channel in the Crystalline Means Discord server and await a response from its users. Link to the server: https://discord.gg/hq3DnBa.
 
-## CMTools asks me to find my FFXIV directory
+## CMTools Asks Me To Locate FFXIV Directory
 
 When you start the CMTools for the first time it will need to be shown where it can find FFXIV files. You should navigate to the folder where you have installed the game. By default the directory with game data is in  `C:/Program Files (x86)/Square Enix/FINAL FANTASY XIV - A Realm Reborn` if you‘ve installed game from SE directly, in case of Steam installations you will find it in your Steam Library folder: `C:/Program Files (x86)/Steam/steamapps/common/FINAL FANTASY XIV - A Realm Reborn`
 
-## Black Loading Screen when entering gpose
+## Black Loading Screen When Entering Gpose
 
 Chances are you gave the game an invalid value for either Main or Offhand weapon in the equipment tab. Make sure to use valid values for them, and try to change them when you already are in gpose.
 
@@ -32,7 +32,7 @@ Chances are you gave the game an invalid value for either Main or Offhand weapon
 
 
 
-## Error when loading a character profile
+## Error When Loading A Character Profile
 
 When you load a character profile and get a following error message:
 
