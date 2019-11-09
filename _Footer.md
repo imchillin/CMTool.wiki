@@ -1,0 +1,2 @@
+Get the latest version of CMTools here: [CMTools on GitHub](https://github.com/imchillin/CMTool/releases)  
+Join the Discord server for help: [Crystalline Means Discord Server]( https://discord.gg/hq3DnBa)
