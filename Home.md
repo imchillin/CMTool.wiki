@@ -4,7 +4,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 
 ### Introduction
 
-* [[What is CMTools | What Is CMTools]] COMING SOON
+* [[What is CMTools? | What Is CMTools]]
 * [[Set up and troubleshooting | Set Up And Troubleshooting]] COMING SOON
 * [[UI introduction | UI Introduction]] COMING SOON
 
@@ -19,6 +19,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 ### Advanced
 
 * [[Posing Matrix | Posing Matrix]] COMING SOON
+* [[Using NPCs and PCs as props | Using NPCs And PCs As Props]] COMING SOON
 * [[Cross-Race posing | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]] COMING SOON
 * [[Saving and loading | Saving And Loading]] COMING SOON
@@ -26,4 +27,4 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 ### Miscellaneous
 
 * [[Limitations | Limitations]] COMING SOON
-* [[Wiki contribution | Wiki Contribution]] COMING SOON
+* [[Wiki contribution and translation | Wiki Contribution And Translation]] COMING SOON

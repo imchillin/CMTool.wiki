@@ -1,1 +1,7 @@
-Coming soon
+ Concept Matrix, herein referred to as "the tool" or "a tool", is a tool that is used to modify certain client side only values and allow them a greater degree of flexibility for making creative and interesting screenshots. It confers no advantage to players who utilize it, and the developers have gone to great lengths to make sure that no part of the tool's functionality can be abused to affect anything outside the scope of the project.
+
+In short this tools allows its users to temporarily change their race, gender, looks, equipment, etc in game. It also allows to use all of the emotes in game, even pose as mobs, other NPCs, etc. With the new features you can even tweak existing emotes or create your own poses using the Posing Matrix. As such this tool can be looked as an advanced screenshot posing and editing tool.
+
+This tool and its base code were originally created by LeonBlade. In the early ages of its lifetime Johto took over, maintaining and updating the SSTools project. Later on Krisan Thyme began work on a new branch - CMTools - which has since been merged into the SSTools. As of now the SSTools and CMTools have merged into one program that we have now.
+
+Concept Matrix should not be used in conjunction with anything that would violate a ToS, and failure to abide by any restrictions, limitations or rules laid out by any relevant bodies is not the responsibility of the developers of the Concept Matrix. Any damages that result from misuse of either the tool in its entirety or any of its component functions or code snippets are additionally not the responsibility of the developers of the tool. 
