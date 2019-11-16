@@ -20,6 +20,8 @@ Keep in mind that all your saved outfits will be kept as they are saved in „My
 
 When you start the CMTools for the first time it will need to be shown where it can find FFXIV files. You should navigate to the folder where you have installed the game. By default the directory with game data is in  `C:/Program Files (x86)/Square Enix/FINAL FANTASY XIV - A Realm Reborn` if you‘ve installed game from SE directly, in case of Steam installations you will find it in your Steam Library folder: `C:/Program Files (x86)/Steam/steamapps/common/FINAL FANTASY XIV - A Realm Reborn`
 
+![InstallationLocationPicker](Set%20Up%20And%20Troubleshooting.assets/InstallationLocationPicker.png)
+
 ## Black Loading Screen When Entering Gpose
 
 Chances are you gave the game an invalid value for either Main or Offhand weapon in the equipment tab. Make sure to use valid values for them, and try to change them when you already are in gpose.
