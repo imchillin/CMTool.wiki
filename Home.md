@@ -10,14 +10,15 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 
 ### Basics
 
-* [[Changing the actor‘s body | Changing The Actors Body]] COMING SOON
-* [[Basic posing | Basic Posing]] COMING SOON
+* [[Changing the actor‘s body | Changing The Actors Body]]
+* [[Basic posing | Basic Posing]]
 * [[Tinkering with the properties | Tinkering With The Properties]] COMING SOON
 * [[Tinkering with the equipment | Tinkering With The Equipment]] COMING SOON
 * [[Tinkering with the world | Tinkering With The World]] COMING SOON
 
 ### Advanced
 
+* [[Pose Combination Guide| Pose Combination Guide]]
 * [[Posing Matrix | Posing Matrix]] COMING SOON
 * [[Using NPCs and PCs as props | Using NPCs And PCs As Props]] COMING SOON
 * [[Cross-Race posing | Cross-Race Posing]]
@@ -27,4 +28,4 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 ### Miscellaneous
 
 * [[Limitations | Limitations]] COMING SOON
-* [[Wiki contribution and translation | Wiki Contribution And Translation]] COMING SOON
+* [[Wiki contribution and translation | Wiki Contribution And Translation]] COMING SOON80

@@ -14,6 +14,7 @@
 
 ### Advanced
 
+* [[Pose Combination Guide | Pose Combination Guide]]
 * [[Posing Matrix | Posing Matrix]]
 * [[Using NPCs and PCs as props | Using NPCs And PCs As Props]]
 * [[Cross-Race posing | Cross-Race Posing]]
