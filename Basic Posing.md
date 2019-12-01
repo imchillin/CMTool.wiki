@@ -24,7 +24,7 @@ There are also ways of changing actor‘s position and rotation, as we will see 
 1. Following options are used to scale the size of actor, their chest *female only*, tail length, muscle tone, and transparency.
 1. Allows you to edit the XYZ position of the actor in game **Make sure to freeze movement in game to avoid actor jumping between different positions.**
 1. Rotate Actor in XYZ planes using sliders or value input if „Rotation Sliders“ option is disabled. Recommended for fine tuning the rotation.
-1. Rotate Actor in XYZ planes by clicking with left, right, and middle mouse buttons and dragging. Recommended for big changes in rotation.
+1. Rotate Actor in XYZ planes by clicking with left, right, and middle mouse buttons and dragging. Recommended for big changes in rotation. Left Mouse Button: Y-Axis Right Mouse Button: X-Axis Middle Mouse Button: Z-Axis.
 
 ![PosingScreen](Basic%20Posing.assets/PosingScreen.png)
 
@@ -70,4 +70,16 @@ If you want to emote underwater simply use the „Idle Animation“ option for p
 
 ![SelectOtherActor](Basic%20Posing.assets/SelectOtherActor.png)
 
+When you want to pose multiple actors, first pose one, then:
+
+1. Pose the first player.
+2. Set Animation Speed to `0` (In CMTool) 
+3. Toggle motion off for that specific player. (In-Game)
+4. Hit the „Unfreeze All“ button.
+5. Click on the next player, use TAB, or the menu in upper left corner.
+6. Pose them.
+
+Here are the results of underwater posing (1), and multiple actor posing (2).
+
 ![UnderwaterAndPCPosing](Basic%20Posing.assets/UnderwaterAndPCPosing.png)
+
