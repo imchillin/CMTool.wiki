@@ -18,7 +18,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 
 ### Advanced
 
-* [[Pose Combination Guide| Pose Combination Guide]]
+* [[Pose Combination Guide | Pose Combination Guide]]
 * [[Posing Matrix | Posing Matrix]] COMING SOON
 * [[Using NPCs and PCs as props | Using NPCs And PCs As Props]] COMING SOON
 * [[Cross-Race posing | Cross-Race Posing]]
