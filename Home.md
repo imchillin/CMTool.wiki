@@ -15,6 +15,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 * [[Tinkering with the properties | Tinkering With The Properties]] COMING SOON
 * [[Tinkering with the equipment | Tinkering With The Equipment]] COMING SOON
 * [[Tinkering with the world | Tinkering With The World]] COMING SOON
+* [[Loading Pre-Made Poses | Loading Pre-Made Poses]]
 
 ### Advanced
 
