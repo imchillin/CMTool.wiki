@@ -2,6 +2,8 @@
 
 Make sure to always use the latest version of CMTools as it usually has most bug fixes and is most stable. For North American, European, and Japanese users its recommended to use https://github.com/imchillin/CMTool/releases to grab the latest release, whereas Chinese and South East Asian users there‘s a page setup by Bluefissure here: https://file.bluefissure.com/FFXIV/ 
 
+如果你在中国服务器，请从此链接下载，https://file.bluefissure.com/FFXIV/
+
 In any case, make sure to download `CMTool.zip` and not the `SourceCode.zip`,  unless you know what you're doing.
 
 When you have the zip file, unpack it and put it somewhere on your computer **Do not put CMTool on Desktop or Program Files folders, Documents can be okay, but some antivirus complain about it.** It's best to put it in another drive or directly in C drive, alternatively if you have installed FFXIV through Steam, you can put it in Steam installation folder.
