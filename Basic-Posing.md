@@ -23,7 +23,7 @@ There are also ways of changing actor‘s position and rotation, as we will see 
 1. Locks the Facial Animation of the selected actor. To properly lock the facial animation of the selected actor, you need to toggle this on, freeze the option, and then set Animation Speed to Zero.
 1. Following options are used to scale the size of actor, their chest *female only*, tail length, muscle tone, and transparency.
 1. Allows you to edit the XYZ position of the actor in game **Make sure to freeze movement in game to avoid actor jumping between different positions.**
-1. Rotate Actor in XYZ planes using sliders or value input if „Rotation Sliders“ option is disabled. Recommended for fine tuning the rotation.
+1. Rotate Actor in XYZ planes using sliders or value input if „Rotation Sliders“ option is disabled. Recommended for fine tuning the rotation. **Remember to click on the „Freeze Rotation“ button before trying to rotate the actor.**
 1. Rotate Actor in XYZ planes by clicking with left, right, and middle mouse buttons and dragging. Recommended for big changes in rotation. Left Mouse Button: Y-Axis Right Mouse Button: X-Axis Middle Mouse Button: Z-Axis.
 
 ![PosingScreen](Basic%20Posing.assets/PosingScreen.png)
@@ -40,7 +40,7 @@ Simple workflow for choosing an emote with Idle and Forced animations can be see
 
 ![EmoteWorkflow](Basic%20Posing.assets/EmoteWorkflow.png)
 
-You can also rotate an actor using the provided tools, for example you can levitate them and rotate them by checking the appropriate boxes and selecting right values for them, as shown here below. **Make sure to freeze motion of the actor you are moving in game, either use the menu or press `2`.**
+You can also rotate an actor using the provided tools, for example you can levitate them and rotate them by checking the appropriate boxes and selecting right values for them, as shown below. **Make sure to freeze motion of the actor you are moving in game, either use the menu or press `2`. Remember to click on the „Freeze Rotation“ button before trying to rotate the actor.**
 
 ![RotateActor](Basic%20Posing.assets/RotateActor.png) ![FreezeActor](Basic%20Posing.assets/FreezeActor.png)
 
