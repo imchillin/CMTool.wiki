@@ -48,10 +48,13 @@ This section will quickly introduce the main parts of the program, giving you a 
 
 Posing Matrix is the new experimental feature in CMTool. It allows you to fine tune the current bone position for actors while in GPose. It will only work in GPose and is quite hard to handle for most part, so be careful or you might end up with an otherworldly abomination on your hands.
 
-1. These buttons toggle which part of the actor‘s skeleton you are editing. In order to edit any of these you need to toggle „Enable Editing“ option in lower right corner. Disabling it will most likely reset your actor back to normal pose.
-1. What it says on the tin, it reverses actor into a T-Pose if you want to restart your editing.
-1. These tools let you edit rotation along all three axis. Rotation sliders make it faster to rotate, but you lose ability to fine tune the rotation.
-1. The save buttons let you save current bone positions for all of the body parts, while load let‘s you load them. At this point in time it is impossible to save them permanently and they will only stay as long as the tool is open. This feature is useful for transferring poses from one race to the other without squishing the body model.
+1. Those sub-menus allow you to change what parts of actor’s skeleton you are editing. They can also be accessed using the buttons in box on the right (4).
+1. Main skeleton editing area, with toggles to choose what bones you are rotating.
+1. Save and load buttons for the bone group, there are now two save slots for each group, making it easier to edit several actors or jump between different poses.
+1. Buttons for changing editing sub-menus, same as in (1).
+1. Rotation sliders and cube for the bone that you have selected in (2).
+1. Settings for Pose Matrix. You need to be in GPose and have editing enabled in order to edit the skeleton. Physics toggle enables and disables skeleton physics, be careful when using that, especially when you have headgear that can be raised or lowered (for example Endless Summer Glasses).
+1. Use this button to detect extra bones like tail, Viera ears, specific haircut bones, etc.
 
 ## World
 
