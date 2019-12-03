@@ -70,7 +70,7 @@ If you want to emote underwater simply use the „Idle Animation“ option for p
 
 ![SelectOtherActor](Basic%20Posing.assets/SelectOtherActor.png)
 
-When you want to pose multiple actors, first pose one, then:
+When you want to pose multiple actors:
 
 1. Pose the first player.
 2. Set Animation Speed to `0` (In CMTool) 
