@@ -2,7 +2,7 @@ With new version of CMTool came ability to save and load Posing Matrix poses. Th
 
 ## Setup
 
-If you haven‘t made any poses yet, or have reinstalled CMTool you will have to create a folder for them in your „Documents“ folder. Default path is as follows: „C:\Users\ *YourUsername* \Documents\ **CMTool\MatrixSaves**“ where you substitute *YourUsername* for the your PC‘s username, and  **CMTool\MatrixSaves** you might have to create yourself if it isn‘t there.
+If you haven‘t made any poses yet, or have reinstalled CMTool you will have to create a folder for them in your „Documents“ folder. Default path is as follows: „C:\Users\ *YourUsername* \Documents\ **CMTool\Matrix Saves**“ where you substitute *YourUsername* for the your PC‘s username, and  **CMTool\Matrix Saves** you might have to create yourself if it isn‘t there.
 
 You can change where they are saved in the „Customization“ tab of the tool, but there‘s often no need to change default save folders.
 
