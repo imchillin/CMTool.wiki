@@ -6,8 +6,8 @@
 
 ### Basics
 
-* [[Changing the actor‘s body | Changing The Actors Body]]
 * [[Basic posing | Basic Posing]]
+* [[Changing the actor‘s body | Changing The Actors Body]]
 * [[Tinkering with the properties | Tinkering With The Properties]]
 * [[Tinkering with the equipment | Tinkering With The Equipment]]
 * [[Tinkering with the world | Tinkering With The World]]
@@ -20,7 +20,6 @@
 * [[Using NPCs and PCs as props | Using NPCs And PCs As Props]]
 * [[Cross-Race posing | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]]
-* [[Saving and loading | Saving And Loading]]
 
 ### Miscellaneous
 
