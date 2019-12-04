@@ -14,9 +14,11 @@ Do not start CMTool before you have logged into the game and loaded your charact
 
 If CMTools starts but all you see is a white screen, you should go to the folder where you have unpacked the CMTools to and then delete everything inside it, after which you should redownload the tool from links above. 
 
-Keep in mind that all your saved outfits will be kept as they are saved in „My Documents“ folder, but you might lose your favorites and such.
+Keep in mind that all your saved outfits will be kept as they are saved in „My Documents“ folder, and other setup is saved in AppData folder.
 
 > Make sure CMTool has its own folder that is NOT on the Desktop and has Administrator Privileges. Your antivirus might block it from accessing and writing to „My Documents“ folder, make sure to disable your antivirus from scanning and blocking it.
+
+If that didn’t help you might have to completely clean your CMTool setup. To do that, clear your installation folder same way as before. Then navigate to `C:\Users\ {USERNAME} \AppData\Roaming\ConceptMatrix` and `C:\Users\ {USERNAME} \AppData\Local\ConceptMatrix` and delete both folders. This will lead to you losing some stuff, but it should fix the white screen problem.
 
 ## Error Message When Starting Or Using CMTools
 
