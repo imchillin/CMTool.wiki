@@ -17,7 +17,7 @@
 
 * [[Pose Combination Guide | Pose Combination Guide]]
 * [[Posing Matrix | Posing Matrix]]
-* [[Using NPCs and PCs as props | Using NPCs And PCs As Props]]
+* [[Using NPCs and Pets As Props | Using NPCs and Pets As Props]]
 * [[Cross-Race posing | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]]
 
