@@ -15,16 +15,16 @@ Tinkering with the properties:
  ✔ Show application of status effects. @started(2019-12-04 08:30) @done (2019-12-04 08:49) @lasted(0:19)
  ☐ Look over guide, fix spelling, and wording.
 Tinkering with the equipment:
- ☐ How to change colour.
- ☐ How to change gear (Props?).
- ☐ Show posing as NPC.
- ☐ Show scaling of weapons **Warn about invalid mainhand**
- ☐ Load/Save gearsets.
+ ✔ How to change colour. @done (2019-12-09 22:09)
+ ✔ How to change gear (Props?). @done (2019-12-09 22:09)
+ ✔ Show posing as NPC. @done (2019-12-09 22:09)
+ ✔ Show scaling of weapons **Warn about invalid mainhand** @done (2019-12-09 22:09)
+ ✔ Load/Save gearsets. @done (2019-12-09 22:09)
  ☐ Look over guide, fix spelling, and wording.
 Tinkering with the world:
- ☐ Show weather changing.
- ☐ Show time changing.
- ☐ Show BGM changing.
+ ☐ Show weather changing. @started(2019-12-09 21:00)
+ ☐ Show time changing. @started(2019-12-09 21:00)
+ ☐ Show BGM changing. @started(2019-12-09 21:00)
  ☐ Look over guide, fix spelling, and wording.
 Loading Pre-Made Poses:
  ☐ Look over guide, fix spelling, and wording.
@@ -39,9 +39,9 @@ Posing Matrix:
  ☐ How advanced load.
  ☐ Look over guide, fix spelling, and wording.
 Using NPCs and PCs as props:
- ☐ Posing pets/chocobo as actors using model 0.
- ☐ How equip weapon/prop and disappear actor.
- ☐ Position actor with weapon.
+ ✔ Posing pets/chocobo as actors using model 0. @done (2019-12-09 22:08)
+ ✔ How equip weapon/prop and disappear actor. @done (2019-12-09 22:08)
+ ✔ Position actor with weapon. @done (2019-12-09 22:08)
  ☐ Look over guide, fix spelling, and wording.
 Cross-Race posing:
  ✔ Fix pictures. @critical @started(2019-12-03 20:00) @done (2019-12-03 22:29) @lasted(2:29)
