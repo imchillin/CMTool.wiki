@@ -12,6 +12,16 @@ Now we have a backup of our character. Here‘s how my actor looks like before w
 
 ![StartingLook](Changing%20The%20Actors%20Body.assets/StartingLook.png)
 
+When you want to load an appearance do the following. Click on the „Load Appearance“ button (Right next to where you saved it before). This will open a load window with following options:
+
+1. Load All Character. This will load both the appearance and equipment that was saved in by you.
+1. Load All [Appearance]. This will only load the appearance data, without changing appearance.
+1. Load All [Equipment]. This will load the equipment, but not change the appearance.
+1. Load .Dat loads saved appearance data from Character Creator in game.
+1. Load Gearset will load saved gearset from the Equipment tab of the tool.
+
+![LoadAppearance](Changing%20The%20Actors%20Body.assets/LoadAppearance.png)
+
 Now we can change some features, the process is the same for every one of them. Let us for example change our skin colour. Click on the „View“ button next to „Skintone“ input (1). Then choose a colour from the menu that shows up on the side (2), and hit „Actor Refresh“ (3).
 
 In case you want the changes to persist better, like when changing location or going into gpose mode, then make sure to check the box next to values you change. In some cases you don‘t need to do it, but other times it‘s required. Just make sure to uncheck every box **before** you select another actor. „Unfreeze All“ in main toolbar is useful for that.

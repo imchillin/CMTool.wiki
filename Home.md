@@ -12,8 +12,8 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 
 * [[Basic posing | Basic Posing]]
 * [[Changing the actor‘s body | Changing The Actors Body]]
-* [[Tinkering with the properties | Tinkering With The Properties]] COMING SOON
-* [[Tinkering with the equipment | Tinkering With The Equipment]] COMING SOON
+* [[Tinkering with the properties | Tinkering With The Properties]]
+* [[Tinkering with the equipment | Tinkering With The Equipment]]
 * [[Tinkering with the world | Tinkering With The World]] COMING SOON
 * [[Loading Pre-Made Poses | Loading Pre-Made Poses]]
 
