@@ -1,6 +1,6 @@
 Changing your equipment is a relatively simple ting. Here‘s how to do it.
 
-> **WARNING: Do not go into GPose with Main Hand values set to 0,0,0. This will softlock the game and you will have to forcibly shut it down. Make sure that your Main Hand is set to a legal value before entering GPose! **
+> **WARNING: Do not go into GPose with Main Hand values set to 0,0,0. This will softlock the game and you will have to forcibly shut it down. Make sure that your Main Hand is set to a legal value before entering GPose!**
 
 ## Changing Gear
 
