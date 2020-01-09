@@ -6,18 +6,18 @@ If you want to change your characters skintone, hair colour, etc. you can change
 
 You can also apply the Wet and Drenched visual effects (2) to your character whenever you want for some of that fresh out of gym look.
 
-![RedDemon](Tinkering With The Properties.assets/RedDemon.png)
+![RedDemon](Tinkering%20With%20The%20Properties.assets/RedDemon.png)
 
 Here’s a quick and dirty example where I turned my character into a red demon.
 
-![DemonBoi](Tinkering With The Properties.assets/DemonBoi.png)
+![DemonBoi](Tinkering%20With%20The%20Properties.assets/DemonBoi.png)
 
 ## Applying GPose Status Effects
 
 Following setting will only work in GPose. First start by opening the GPose menu in game (default keybind is `r`) and apply any status effect (1), what you choose is not important.
 
-![Fetters](Tinkering With The Properties.assets/Fetters.png)
+![Fetters](Tinkering%20With%20The%20Properties.assets/Fetters.png)
 
 Then in CMTool apply the status effect you want (1) Fetters in this example. Then go back into the game and disable the status effect in GPose menu. Now your character should have the chosen status effect applied to them as shown above. If you want to, you can disable it with „Reset” button, without having to leave GPose.
 
-![StatusEffect](Tinkering With The Properties.assets/StatusEffect.png)
+![StatusEffect](Tinkering%20With%20The%20Properties.assets/StatusEffect.png)
