@@ -22,7 +22,7 @@ If that didn’t help you might have to completely clean your CMTool setup. To d
 
 ## Error Message When Starting Or Using CMTools
 
- If reinstalling Concept Matrix into its own non-Desktop folder does not resolve the error message, please post the error log from your Concept Matrix folder in #report-a-bug channel in the Crystalline Means Discord server and await a response from its users. Link to the server: https://discord.gg/hq3DnBa.
+ If reinstalling Concept Matrix into its own non-Desktop folder does not resolve the error message, please post the error log from your Concept Matrix folder in #help in the Crystalline Means Discord server and await a response from its users. Link to the server: https://discord.gg/hq3DnBa.
 
 ## CMTools Asks Me To Locate FFXIV Directory
 
