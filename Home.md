@@ -24,6 +24,7 @@ Welcome to the CMTool wiki! This wiki is meant to function as a introduction to 
 * [[Using NPCs and Pets As Props | Using NPCs and Pets As Props]]
 * [[Cross-Race posing | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]] COMING SOON
+* [[Using the Entity List | Using the Entity List]]
 
 ### Miscellaneous
 
