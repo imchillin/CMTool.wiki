@@ -20,6 +20,7 @@
 * [[Using NPCs and Pets As Props | Using NPCs and Pets As Props]]
 * [[Cross-Race posing | Cross-Race Posing]]
 * [[Posing NPCs | Posing NPCs]]
+* [[Using the Entity List | Using the Entity List]]
 
 ### Miscellaneous
 
